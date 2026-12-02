@@ -42,6 +42,8 @@ PostgreSQL can be [downloaded from their page here](https://www.postgresql.org/d
 
 ### Fedora
 
+It is strongly recommended to use Fedora with a desktop environment (DE) for the following. While the script doesn't require a DE after setting up the SMTP server settings, future edits are made far easier by having the GUI. Active Status has been tested and works for Fedora versions 44 and 45.
+
 ```bash
 #Set up SQL
 sudo chmod +x ./fedora/setup-sql/fedora.sh
